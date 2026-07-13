@@ -1,0 +1,17 @@
+Student ID: 1, Semester: 2, GPA: 2.30, Attendance: 64
+Student ID: 4, Semester: 1, GPA: 2.04, Attendance: 54
+Student ID: 4, Semester: 3, GPA: 2.47, Attendance: 52
+Student ID: 7, Semester: 2, GPA: 2.12, Attendance: 60
+Student ID: 11, Semester: 2, GPA: 2.49, Attendance: 56
+Student ID: 12, Semester: 1, GPA: 2.35, Attendance: 77
+Student ID: 13, Semester: 1, GPA: 2.15, Attendance: 71
+Student ID: 16, Semester: 2, GPA: 2.36, Attendance: 94
+Student ID: 17, Semester: 3, GPA: 2.41, Attendance: 65
+Student ID: 19, Semester: 2, GPA: 2.40, Attendance: 56
+Student ID: 21, Semester: 1, GPA: 2.06, Attendance: 96
+Student ID: 22, Semester: 1, GPA: 2.29, Attendance: 75
+Student ID: 22, Semester: 2, GPA: 2.24, Attendance: 52
+Student ID: 25, Semester: 3, GPA: 2.34, Attendance: 81
+Student ID: 26, Semester: 1, GPA: 2.48, Attendance: 54
+Student ID: 27, Semester: 2, GPA: 2.24, Attendance: 91
+Student ID: 29, Semester: 3, GPA: 2.33, Attendance: 82
